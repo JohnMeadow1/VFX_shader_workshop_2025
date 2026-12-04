@@ -1,4 +1,4 @@
-[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://cxdrpnu070vkk"]
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cxdrpnu070vkk"]
 
 [ext_resource type="Shader" uid="uid://bpsb48m2xbvbe" path="res://DistortSimulation/DistortSimulation.gdshader" id="1_2bogw"]
 

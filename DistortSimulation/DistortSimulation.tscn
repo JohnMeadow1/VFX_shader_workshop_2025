@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://bynlxld3urebg"]
+[gd_scene format=3 uid="uid://bynlxld3urebg"]
 
 [ext_resource type="Texture2D" uid="uid://c3h1fxipp0mmj" path="res://Sprites/BackgroundPurpleDark01.png" id="1_jfut4"]
 [ext_resource type="Texture2D" uid="uid://cf4ddwf75ggsa" path="res://Sprites/Background.png" id="2_emf8a"]
@@ -56,13 +56,13 @@ shader_parameter/chromatic_aberations = 1.0
 [sub_resource type="ViewportTexture" id="ViewportTexture_luk7u"]
 viewport_path = NodePath("GeneratedNormalViewport")
 
-[node name="Game" type="Node2D"]
+[node name="Game" type="Node2D" unique_id=1855472276]
 metadata/_edit_lock_ = true
 
-[node name="Background" type="CanvasLayer" parent="."]
+[node name="Background" type="CanvasLayer" parent="." unique_id=275074061]
 layer = -128
 
-[node name="Background" type="TextureRect" parent="Background"]
+[node name="Background" type="TextureRect" parent="Background" unique_id=1127753719]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -75,7 +75,7 @@ expand_mode = 5
 stretch_mode = 5
 metadata/_edit_lock_ = true
 
-[node name="BackgroundStars" type="TextureRect" parent="Background"]
+[node name="BackgroundStars" type="TextureRect" parent="Background" unique_id=577002122]
 unique_name_in_owner = true
 visible = false
 offset_right = 1920.0
@@ -83,9 +83,9 @@ offset_bottom = 1080.0
 texture = ExtResource("2_emf8a")
 metadata/_edit_lock_ = true
 
-[node name="ObjectCanvas" type="CanvasLayer" parent="."]
+[node name="ObjectCanvas" type="CanvasLayer" parent="." unique_id=726838662]
 
-[node name="ViewportContainer" type="SubViewportContainer" parent="ObjectCanvas"]
+[node name="ViewportContainer" type="SubViewportContainer" parent="ObjectCanvas" unique_id=1559089289]
 unique_name_in_owner = true
 anchors_preset = 15
 anchor_right = 1.0
@@ -94,7 +94,7 @@ grow_horizontal = 2
 grow_vertical = 2
 pivot_offset = Vector2(960, 540)
 
-[node name="Viewport" type="SubViewport" parent="ObjectCanvas/ViewportContainer"]
+[node name="Viewport" type="SubViewport" parent="ObjectCanvas/ViewportContainer" unique_id=558770224]
 unique_name_in_owner = true
 transparent_bg = true
 handle_input_locally = false
@@ -104,17 +104,17 @@ physics_object_picking_first_only = true
 size = Vector2i(1920, 1080)
 render_target_update_mode = 4
 
-[node name="RandomInternetImage" type="Sprite2D" parent="ObjectCanvas/ViewportContainer/Viewport"]
+[node name="RandomInternetImage" type="Sprite2D" parent="ObjectCanvas/ViewportContainer/Viewport" unique_id=1467728142]
 position = Vector2(580, 324)
 texture = ExtResource("3_qelcs")
 
-[node name="GeneratedNormalViewport" type="SubViewport" parent="."]
+[node name="GeneratedNormalViewport" type="SubViewport" parent="." unique_id=1426237]
 transparent_bg = true
 handle_input_locally = false
 use_hdr_2d = true
 size = Vector2i(1920, 1080)
 
-[node name="ObjectToBlur" type="TextureRect" parent="GeneratedNormalViewport"]
+[node name="ObjectToBlur" type="TextureRect" parent="GeneratedNormalViewport" unique_id=947778230]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -124,7 +124,7 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 texture = SubResource("ViewportTexture_7f1cm")
 
-[node name="BlurMaskShader" type="TextureRect" parent="GeneratedNormalViewport"]
+[node name="BlurMaskShader" type="TextureRect" parent="GeneratedNormalViewport" unique_id=2126113353]
 material = SubResource("ShaderMaterial_b25wg")
 anchors_preset = 15
 anchor_right = 1.0
@@ -135,29 +135,29 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 texture = SubResource("ViewportTexture_5k0c1")
 
-[node name="SubViewportVFX" type="SubViewport" parent="."]
+[node name="SubViewportVFX" type="SubViewport" parent="." unique_id=547271878]
 transparent_bg = true
 size = Vector2i(480, 270)
 render_target_clear_mode = 2
 render_target_update_mode = 4
 
-[node name="SimulationSprite" type="Sprite2D" parent="SubViewportVFX"]
+[node name="SimulationSprite" type="Sprite2D" parent="SubViewportVFX" unique_id=157958159]
 material = ExtResource("5_g04tn")
 scale = Vector2(240, 135)
 texture = ExtResource("6_0ks6d")
 centered = false
 
-[node name="Marker1" type="Sprite2D" parent="SubViewportVFX"]
+[node name="Marker1" type="Sprite2D" parent="SubViewportVFX" unique_id=1905012277]
 unique_name_in_owner = true
 position = Vector2(284.18, 112.75)
 scale = Vector2(0.05, 0.05)
 texture = ExtResource("7_m2xl5")
 
-[node name="Wolrd2DCanvas" type="CanvasLayer" parent="."]
+[node name="Wolrd2DCanvas" type="CanvasLayer" parent="." unique_id=1971271156]
 unique_name_in_owner = true
 layer = 2
 
-visible = false
+[node name="SimulationVFX" type="Sprite2D" parent="Wolrd2DCanvas" unique_id=176751404]
 z_index = 9
 material = SubResource("ShaderMaterial_r25a3")
 scale = Vector2(4, 4)
@@ -165,10 +165,10 @@ texture = SubResource("ViewportTexture_jdklj")
 centered = false
 script = ExtResource("8_h4ls7")
 
-[node name="World2D" type="Node2D" parent="Wolrd2DCanvas"]
+[node name="World2D" type="Node2D" parent="Wolrd2DCanvas" unique_id=1899427896]
 unique_name_in_owner = true
 
-[node name="BlobShield" type="Sprite2D" parent="Wolrd2DCanvas/World2D"]
+[node name="BlobShield" type="Sprite2D" parent="Wolrd2DCanvas/World2D" unique_id=928294405]
 material = SubResource("ShaderMaterial_40b7u")
 texture = SubResource("ViewportTexture_luk7u")
 centered = false
