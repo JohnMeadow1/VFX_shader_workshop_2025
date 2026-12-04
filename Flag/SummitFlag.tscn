@@ -1,0 +1,72 @@
+[gd_scene format=3 uid="uid://d15of14vbfjek"]
+
+[ext_resource type="Shader" uid="uid://c7j3bpkl6fh8c" path="res://Flag/SummitFlag.gdshader" id="1_5f32o"]
+[ext_resource type="Texture2D" uid="uid://dh0gr02yk75h1" path="res://Flag/SummitFlag_stick.png" id="1_but12"]
+[ext_resource type="Texture2D" uid="uid://dtgxmi6quub6a" path="res://Flag/SummitFlag_fabric.png" id="3_vn630"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_wiuwy"]
+shader = ExtResource("1_5f32o")
+shader_parameter/time_offset = 0.0
+shader_parameter/fps = 60.0
+shader_parameter/resolution = 30.0
+shader_parameter/speed = Vector2(2, 1)
+shader_parameter/frequency = Vector2(2.5, 7.5)
+shader_parameter/amplitude = Vector2(0.05, 0.1)
+
+[sub_resource type="Animation" id="Animation_pf2ll"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SummitFlag:material:shader_parameter/time_offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_vj86b"]
+resource_name = "Wave"
+length = 10.0
+loop_mode = 1
+step = 0.1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SummitFlag:material:shader_parameter/time_offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 10),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.0, 10.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0dh5a"]
+_data = {
+&"RESET": SubResource("Animation_pf2ll"),
+&"Wave": SubResource("Animation_vj86b")
+}
+
+[node name="SummitFlag" type="Node2D" unique_id=1068814868]
+
+[node name="SummitStick" type="Sprite2D" parent="." unique_id=490887240]
+texture_filter = 1
+position = Vector2(0, -104)
+texture = ExtResource("1_but12")
+region_rect = Rect2(0, 0, 24, 270)
+
+[node name="SummitFlag" type="Sprite2D" parent="." unique_id=1675881758]
+texture_filter = 1
+texture_repeat = 1
+material = SubResource("ShaderMaterial_wiuwy")
+position = Vector2(65, -181)
+texture = ExtResource("3_vn630")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1300818260]
+libraries/ = SubResource("AnimationLibrary_0dh5a")
+autoplay = &"Wave"
