@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c5sv1201m041p"]
+
+[ext_resource type="Script" uid="uid://c5gmn0y02xb11" path="res://Asteroid/Asteroid.gd" id="1_gfnam"]
+[ext_resource type="Material" uid="uid://dduuuhciohdnt" path="res://Asteroid/Asteroid.tres" id="1_vfuku"]
+[ext_resource type="Texture2D" uid="uid://bwdwqoiot1ffr" path="res://Asteroid/asteroid_normal_map_128.png" id="2_vxdfa"]
+
+[node name="Asteroid" type="Node2D" unique_id=2147179036]
+script = ExtResource("1_gfnam")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1866732135]
+unique_name_in_owner = true
+material = ExtResource("1_vfuku")
+position = Vector2(481, 270)
+scale = Vector2(4, 4)
+texture = ExtResource("2_vxdfa")

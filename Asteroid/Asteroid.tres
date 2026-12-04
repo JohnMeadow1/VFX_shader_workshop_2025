@@ -1,0 +1,20 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dduuuhciohdnt"]
+
+[ext_resource type="Shader" uid="uid://bqyxab1qs00lh" path="res://Asteroid/Asteroid.gdshader" id="1_r635d"]
+[ext_resource type="Texture2D" uid="uid://de2c1cu4nrbw1" path="res://Asteroid/asteroid_combined_map_128.png" id="2_1ypy5"]
+[ext_resource type="Texture2D" uid="uid://bwdwqoiot1ffr" path="res://Asteroid/asteroid_normal_map_128.png" id="3_4wu4p"]
+
+[resource]
+shader = ExtResource("1_r635d")
+shader_parameter/ambient_light = 0.12
+shader_parameter/light_color = Color(1, 1, 1, 1)
+shader_parameter/base_color = Color(0.45, 0.4, 0.35, 1)
+shader_parameter/light_position = Vector3(-500, -500, 350)
+shader_parameter/lod = 0.0
+shader_parameter/asteroid_texture_combined = ExtResource("2_1ypy5")
+shader_parameter/asteroid_texture_normal = ExtResource("3_4wu4p")
+shader_parameter/specular_intensity = 0.5
+shader_parameter/rougness_value = 0.0
+shader_parameter/metalness_value = 0.0
+shader_parameter/ambient_occlusion_strength = 0.2
+shader_parameter/brightness = 1.0
