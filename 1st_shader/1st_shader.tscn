@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://yid8b3l61pla"]
+
+[ext_resource type="Texture2D" uid="uid://dmtssq5dbl7he" path="res://Sprites/RandomInternet_image.png" id="1_3caag"]
+[ext_resource type="Texture2D" uid="uid://bivjqtblq4ie4" path="res://icon.svg" id="1_bmbv7"]
+[ext_resource type="Texture2D" uid="uid://bxvr043b6w7dy" path="res://Sprites/RandomInternet_image_normal.png" id="2_c40gt"]
+[ext_resource type="Texture2D" uid="uid://ce1rf434mubd0" path="res://Sprites/256_circle_squared.png" id="3_4ru7l"]
+[ext_resource type="Shader" uid="uid://ym8gbuj51u0a" path="res://1st_shader/1st_shader.gdshader" id="4_4g5d7"]
+[ext_resource type="Texture2D" uid="uid://dtgxmi6quub6a" path="res://Flag/SummitFlag_fabric.png" id="5_127nm"]
+
+[sub_resource type="CanvasTexture" id="CanvasTexture_w1o2q"]
+diffuse_texture = ExtResource("1_3caag")
+normal_texture = ExtResource("2_c40gt")
+specular_texture = ExtResource("1_3caag")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hesm1"]
+shader = ExtResource("4_4g5d7")
+shader_parameter/my_texture = ExtResource("5_127nm")
+shader_parameter/position = 3.23999992757952
+shader_parameter/color = Color(1, 0, 0, 1)
+
+[node name="1st_shader" type="Node2D" unique_id=1155579171]
+
+[node name="CanvasTexture" type="Sprite2D" parent="." unique_id=413788309]
+position = Vector2(879, 258)
+texture = SubResource("CanvasTexture_w1o2q")
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1041607364]
+position = Vector2(795, 180)
+scale = Vector2(2, 2)
+color = Color(1, 0.7294118, 0.34509805, 1)
+texture = ExtResource("3_4ru7l")
+height = 50.0
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=417737626]
+material = SubResource("ShaderMaterial_hesm1")
+position = Vector2(1216, 402)
+texture = ExtResource("1_bmbv7")
