@@ -1,0 +1,9 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://c3pdkkhpng4ug"]
+
+[ext_resource type="Shader" uid="uid://cgv6dn73xlgl3" path="res://Highligh/Highligh.gdshader" id="1_7kx7r"]
+
+[resource]
+shader = ExtResource("1_7kx7r")
+shader_parameter/highlight_speed = 0.5
+shader_parameter/highlight_width = 0.25
+shader_parameter/highlight_strength = 1.0
