@@ -1,0 +1,18 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://dl77yisqfa6tf"]
+
+[ext_resource type="Shader" uid="uid://dl0fnfegwiw03" path="res://Crystal/Crystal.gdshader" id="1_w1o2q"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_w1o2q")
+shader_parameter/offset = 0.5
+shader_parameter/is_refrat_effect = 0.25
+shader_parameter/iridescence_value = 0.5
+shader_parameter/pin_light = 0.1
+shader_parameter/rim_glow = 10.0
+shader_parameter/rim_tint = 0.01
+shader_parameter/roughness = 0.5
+shader_parameter/specular = 0.5
+shader_parameter/color_low = Color(0, 0.6, 0, 1)
+shader_parameter/color_mid = Color(0, 1, 0, 1)
+shader_parameter/color_high = Color(1, 1, 0, 1)
